@@ -6,7 +6,7 @@
  * - File uploads
  */
 
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = 'https://vani-tech.vercel.app';
 
 /**
  * Get current authenticated user

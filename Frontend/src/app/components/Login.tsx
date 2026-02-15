@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { CustomCursor } from './CustomCursor';
 import { WaveBackground } from './WaveBackground';
+import { getGoogleLoginUrl } from '../services/api';
 
 interface LoginProps {
   onLogin: () => void;
@@ -97,7 +98,7 @@ export function Login({ onLogin, onBack, onSignup }: LoginProps) {
             <motion.a
               whileHover={{ scale: 1.02, y: -2 }}
               whileTap={{ scale: 0.98 }}
-              href="http://localhost:5000/auth/google"
+              href={getGoogleLoginUrl()}
               className="interactive w-full px-6 py-3 bg-white border-2 border-[#301934]/20 text-[#301934] rounded-lg shadow-lg flex items-center justify-center gap-3 hover:border-[#FFB300] transition-colors"
             >
               <svg className="w-6 h-6" viewBox="0 0 24 24">
